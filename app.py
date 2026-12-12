@@ -22,6 +22,41 @@ st.set_page_config(
 TMDB_API_KEY = st.secrets["TMDB_API_KEY"]
 
 
+# Temporary TMDB API Test
+if st.button("🧪 Test TMDB Connection"):
+
+    try:
+        response = requests.get(
+            "https://api.themoviedb.org/3/search/movie",
+            params={
+                "api_key": TMDB_API_KEY,
+                "query": "Toy Story"
+            },
+            timeout=20
+        )
+
+        st.write("HTTP Status:", response.status_code)
+
+        if response.status_code == 200:
+            data = response.json()
+            results = data.get("results", [])
+
+            st.success("TMDB API Connected!")
+
+            st.write("Movies found:", len(results))
+
+            if results:
+                st.write("Test movie:", results[0]["title"])
+                st.write("Poster path:", results[0].get("poster_path"))
+
+        else:
+            st.error("TMDB API request failed.")
+            st.write(response.text[:500])
+
+    except requests.RequestException as error:
+        st.error(f"Connection error: {error}")
+
+
 # TMDB movie search
 
 
