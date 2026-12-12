@@ -110,54 +110,43 @@ search_tmdb_movie.clear()
 
 # Download and cache movie posters
 
-
-
 def get_movie_poster(movie_id, title):
 
     os.makedirs("posters", exist_ok=True)
 
-    poster_file = os.path.join(
-        "posters",
-        f"{movie_id}.jpg"
-    )
+    poster_file = os.path.join("posters", f"{movie_id}.jpg")
 
-    # First reuse an existing valid poster
+    # Check existing poster
     if os.path.isfile(poster_file):
         try:
             with Image.open(poster_file) as img:
                 img.verify()
 
-            return poster_file, search_tmdb_movie(
-                title, TMDB_API_KEY
-            )
+            return poster_file, None
 
         except (UnidentifiedImageError, OSError):
             os.remove(poster_file)
 
-    # Fetch poster only when local file is missing
-    movie_details = search_tmdb_movie(
-        title,
-        TMDB_API_KEY
-    )
+    # Search movie in TMDB
+    movie_details = search_tmdb_movie(title, TMDB_API_KEY)
 
     if not movie_details:
+        print("MOVIE NOT FOUND:", title)
         return None, None
 
     poster_path = movie_details.get("poster_path")
 
     if not poster_path:
+        print("POSTER PATH MISSING:", title)
         return None, movie_details
 
-    image_url = (
-        f"https://image.tmdb.org/t/p/w500{poster_path}"
-    )
+    image_url = f"https://image.tmdb.org/t/p/w500{poster_path}"
 
     try:
-        response = requests.get(
-            image_url,
-            headers={"User-Agent": "Mozilla/5.0"},
-            timeout=20
-        )
+        response = requests.get(image_url, timeout=20)
+
+        print("IMAGE STATUS:", response.status_code)
+
         response.raise_for_status()
 
         with open(poster_file, "wb") as file:
@@ -166,14 +155,24 @@ def get_movie_poster(movie_id, title):
         with Image.open(poster_file) as img:
             img.verify()
 
+        print("POSTER DOWNLOADED:", title)
+
         return poster_file, movie_details
 
-    except (requests.RequestException, UnidentifiedImageError, OSError):
+    except (requests.RequestException, UnidentifiedImageError, OSError) as error:
+        print("POSTER DOWNLOAD ERROR:", title, error)
+
         if os.path.exists(poster_file):
             os.remove(poster_file)
 
         return None, movie_details
 
+
+
+
+    
+  
+    
 
 # Custom CSS
 st.markdown("""
