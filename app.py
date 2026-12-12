@@ -42,14 +42,14 @@ def search_tmdb_movie(title, api_key):
 
     try:
         response = requests.get(
-            "https://api.themoviedb.org/3/search/movie",
-            params=params,
-            headers={"User-Agent": "Mozilla/5.0"},
+            "https://api.themoviedb.org/3/configuration",
+            params={"api_key": api_key},
             timeout=20
         )
+
         print("TMDB STATUS:", response.status_code)
         print("TMDB RESPONSE:", response.text[:500])
-        
+
         response.raise_for_status()
 
         results = response.json().get("results", [])
