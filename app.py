@@ -47,6 +47,9 @@ def search_tmdb_movie(title, api_key):
             headers={"User-Agent": "Mozilla/5.0"},
             timeout=20
         )
+        print("TMDB STATUS:", response.status_code)
+        print("TMDB RESPONSE:", response.text[:500])
+        
         response.raise_for_status()
 
         results = response.json().get("results", [])
