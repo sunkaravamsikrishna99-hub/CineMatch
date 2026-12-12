@@ -26,6 +26,9 @@ TMDB_API_KEY = st.secrets["TMDB_API_KEY"]
 
 
 @st.cache_data(show_spinner=False)
+
+
+@st.cache_data(show_spinner=False)
 def search_tmdb_movie(title, api_key):
     match = re.search(r"\((\d{4})\)$", title)
     year = match.group(1) if match else None
@@ -42,19 +45,18 @@ def search_tmdb_movie(title, api_key):
 
     try:
         response = requests.get(
-            "https://api.themoviedb.org/3/configuration",
-            params={"api_key": api_key},
+            "https://api.themoviedb.org/3/search/movie",
+            params=params,
             timeout=20
         )
 
         print("TMDB STATUS:", response.status_code)
-        print("TMDB RESPONSE:", response.text[:500])
-
         response.raise_for_status()
 
         results = response.json().get("results", [])
 
-        # Match the exact movie title
+        print("TMDB RESULTS:", len(results))
+
         normalized_title = re.sub(
             r"[^a-z0-9]", "", clean_title.lower()
         )
@@ -67,7 +69,6 @@ def search_tmdb_movie(title, api_key):
             ) == normalized_title
         ]
 
-        # Prefer the exact title and year
         selected_movie = None
 
         for movie in exact_matches:
@@ -77,13 +78,8 @@ def search_tmdb_movie(title, api_key):
                 selected_movie = movie
                 break
 
-        # If year match is unavailable, use exact title
         if selected_movie is None and exact_matches:
             selected_movie = exact_matches[0]
-
-        # If exact match has no poster, try another result
-        if selected_movie and selected_movie.get("poster_path") is None:
-            selected_movie = None
 
         if selected_movie is None:
             selected_movie = next(
@@ -100,10 +96,9 @@ def search_tmdb_movie(title, api_key):
             }
 
     except requests.RequestException as error:
-        print("TMDB Error:", error)
+        print("TMDB ERROR:", error)
 
     return None
-search_tmdb_movie.clear()
 
 
 
