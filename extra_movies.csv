@@ -1,0 +1,420 @@
+movieId,title,genre,industry,original_language,release_date,popularity,vote_average,poster_path
+tmdb_1395627,Vrushakarma,Unknown,Telugu,te,2026-12-03,26.0603,6.5,/amNYQ0qy5NNn29ZRXdy9RdwIp1G.jpg
+tmdb_579974,RRR,Unknown,Telugu,te,2022-03-24,14.5334,7.723,/wE0I6efAW4cDDmZQWtwZMOW44EJ.jpg
+tmdb_1389379,Ranabaali,Unknown,Telugu,te,2026-10-15,8.7247,5.556,/cXaCyYYbafVyMrs8rwKmxezBYPJ.jpg
+tmdb_1713050,Alias Rukmini,Unknown,Telugu,te,2026-12-03,6.0247,0.0,/sbm8Rcs9ba0jVO7eAB0efNq6qMi.jpg
+tmdb_1496785,Aadarsha Kutumbam House No 47,Unknown,Telugu,te,2026-10-30,7.7247,5.3,/uOo2T5pZmW4APO6o95yLycvTonU.jpg
+tmdb_1376856,The Paradise,Unknown,Telugu,te,2026-09-23,5.9224,4.8,/smghVMoMWSIFi5dgIz4w1UIcEcY.jpg
+tmdb_1057265,Peddi,Unknown,Telugu,te,2026-06-03,5.3072,5.691,/kJAJNNBYlbqAcpTDxBNnaILSMTy.jpg
+tmdb_256040,Bāhubali: The Beginning,Unknown,Telugu,te,2015-07-09,4.5462,7.575,/9BAjt8nSSms62uOVYn1t3C3dVto.jpg
+tmdb_811941,Devara: Part 1,Unknown,Telugu,te,2024-09-26,4.6209,6.806,/lQfuaXjANoTsdx5iS0gCXlK9D2L.jpg
+tmdb_443653,Winner,Unknown,Telugu,te,2017-02-24,4.8296,4.0,/h8LelgrsLLhheTfKrSLFs02t7mi.jpg
+tmdb_801688,Kalki 2898-AD,Unknown,Telugu,te,2024-06-26,4.5769,6.419,/rstcAnBeCkxNQjNp3YXrF6IP1tW.jpg
+tmdb_1403735,Laila,Unknown,Telugu,te,2025-02-14,4.313,5.111,/l4gsNxFPGpzbq0D6QK1a8vO1lBz.jpg
+tmdb_350312,Bāhubali 2: The Conclusion,Unknown,Telugu,te,2017-04-27,4.1204,7.505,/21sC2assImQIYCEDA84Qh9d1RsK.jpg
+tmdb_1322273,Aakasamlo Oka Tara,Unknown,Telugu,te,2026-11-20,4.5635,9.333,/tN7NLrqxwhDsAgXuJSMg3CPmtTj.jpg
+tmdb_1022453,The Rajasaab,Unknown,Telugu,te,2026-01-08,4.2496,4.65,/nvK6gYa4diCnQkDVN42uoYXPrdT.jpg
+tmdb_1606527,418,Unknown,Telugu,te,2026-10-22,3.6416,6.227,/oaZFZQtqQFQOdSoaZanDeNQZc25.jpg
+tmdb_1803837,Summer Holidays,Unknown,Telugu,te,2026-11-06,3.3136,0.0,/cud7NYBCaB5nmljeBGGPnrjYlMj.jpg
+tmdb_770906,Salaar: Part 1 - Ceasefire,Unknown,Telugu,te,2023-12-21,3.6662,6.842,/wjyUcWRVvXaZQ4iahA3TNvrsDls.jpg
+tmdb_365187,Nannaku Prematho...,Unknown,Telugu,te,2016-01-13,4.5374,6.9,/m367sg94fjndxIB9h3kQ6P9Fx72.jpg
+tmdb_1641520,DNK,Unknown,Telugu,te,2026-11-12,5.6677,0.0,/3KrtkdQJa8QHnydwBOaaQ9oW3Lk.jpg
+tmdb_1441228,Irumudi,Unknown,Telugu,te,2026-08-20,4.2562,6.485,/dVFtTKMWW1aq7aWq30wjwOP6W3J.jpg
+tmdb_1440539,Itllu Arjuna,Unknown,Telugu,te,2026-11-12,4.8697,6.5,/305TOBJYCjuZriRu9FrbRHOprPX.jpg
+tmdb_1505644,ENE Repeat,Unknown,Telugu,te,2026-11-18,4.3435,7.0,/qMBlRfQNusaUhhBAIcHmforVTW5.jpg
+tmdb_920708,Vāranāsi,Unknown,Telugu,te,2027-04-07,3.2094,0.0,/9XHgX5XEQt95nwZIlp2yiMaw65D.jpg
+tmdb_857598,Pushpa 2 - The Rule,Unknown,Telugu,te,2024-12-04,3.3141,6.163,/1T21FblunT0y8fz7YaW8JMYgUKm.jpg
+tmdb_1359490,MAD 2,Unknown,Telugu,te,2025-03-27,4.0634,6.071,/cYGNd3oMRYsvM9gW4i0bzAclOUb.jpg
+tmdb_63434,Sri Ramadasu,Unknown,Telugu,te,2006-03-31,3.313,6.2,/3FZySRwK90tQxaslJjRA1X7j23g.jpg
+tmdb_1696236,Mareechika,Unknown,Telugu,te,2026-05-29,2.7745,0.0,/huPugRFCfwTrJSN09B5Z4BKssye.jpg
+tmdb_138078,Shirdi Sai,Unknown,Telugu,te,2012-09-06,3.7426,4.8,/h26WNpJ6rNgff5G0SQTwSPwzytF.jpg
+tmdb_1227241,Maa Inti Bangaram,Unknown,Telugu,te,2026-06-18,3.2285,6.479,/iSRIxnizjINdc7Dy68HQRkcPSR2.jpg
+tmdb_280363,Aditya 369,Unknown,Telugu,te,1991-08-18,3.2766,7.4,/c2hMK5jAZYsEiiGIkeVtx7AeOK4.jpg
+tmdb_77802,Kathi Kantha Rao,Unknown,Telugu,te,2010-12-10,3.1162,4.8,/lN305RUQgzKycvtZCyYturoQUB7.jpg
+tmdb_1261763,Don't Trouble the Trouble,Unknown,Telugu,te,2026-10-02,2.9919,5.75,/lxgQu74WalgmhWnSEqweyYj8fnc.jpg
+tmdb_1239511,Lucky Baskhar,Unknown,Telugu,te,2024-10-30,3.2283,7.63,/a47JQFl9L7VDa79tEvnTOJe0rPa.jpg
+tmdb_1220522,Dacoit,Unknown,Telugu,te,2026-04-10,2.7687,6.818,/lbrnJY7E0a9xxgj2cotNp6YI4dz.jpg
+tmdb_645708,Dragon,Unknown,Telugu,te,2027-06-10,2.531,0.0,/qKQEdXj8OFqMjj000RmlU7qQHWR.jpg
+tmdb_1620668,Mayookha,Unknown,Telugu,te,2026-10-09,2.6829,7.0,/7DPJPa3IX8jgthqK8sSnENrVzhA.jpg
+tmdb_94987,Sri Rama Rajyam,Unknown,Telugu,te,2011-11-17,3.6518,6.0,/gc2sbV8xhxvhGBbKLgT42SWBj7S.jpg
+tmdb_690957,Pushpa: The Rise,Unknown,Telugu,te,2021-12-16,2.8155,6.788,/4DpNRjV7ITZ1GzCvrvCk86th0w.jpg
+tmdb_1068452,Hi Nanna,Unknown,Telugu,te,2023-12-07,2.5106,7.924,/hhMLtq9m1aK0dpY9Wcq26XeDH2z.jpg
+tmdb_200013,Ongole Githa,Unknown,Telugu,te,2013-02-01,2.9962,4.2,/qPMdEk1Cqz8MFxjk2QccF7xPSIj.jpg
+tmdb_226197,Bhageeratha,Unknown,Telugu,te,2005-10-05,3.5098,5.2,/liasQz66Thi1fnic9cZ8uoSSWSs.jpg
+tmdb_1408158,Epic - First Semester,Unknown,Telugu,te,2026-09-10,2.7623,4.667,/pXf3VlwaCgxvS7kvQlQ3QBwjZpy.jpg
+tmdb_1511417,Bāhubali: The Epic,Unknown,Telugu,te,2025-10-29,2.6052,6.433,/z9YIo2qscyaXYgRqIdRJtND3bw8.jpg
+tmdb_1450342,Bhogi,Unknown,Telugu,te,2026-11-27,2.6342,0.0,/iZohKbCpE79UcpfaieWzyk5Uu08.jpg
+tmdb_1637705,#Cult,Unknown,Telugu,te,2026-10-30,2.4756,4.0,/zSRlij0VRLLpK12iKK4bUFdA2R2.jpg
+tmdb_480812,Raju Gari Gadhi 2,Unknown,Telugu,te,2017-10-13,1.5257,4.6,/6Rr8Z3BkqeF4ivRdtTiX816Tbzl.jpg
+tmdb_1060046,HIT: The Third Case,Unknown,Telugu,te,2025-04-30,2.4846,6.697,/wT9tGyFol4RBwkjESXUWeBdnLJn.jpg
+tmdb_673392,Radhe Shyam,Unknown,Telugu,te,2022-03-10,2.2035,5.194,/szAa23SWNIgJHsvSRyQrvyFT8ef.jpg
+tmdb_132440,Current,Unknown,Telugu,te,2009-06-18,2.8218,6.5,/rw4UnqZmNIFhAWd7KvDSrJcUPjJ.jpg
+tmdb_1408170,Lenin,Unknown,Telugu,te,2026-07-10,2.5353,5.727,/rAHQviBq8Fxi20hNtHPGLnr4L0f.jpg
+tmdb_811944,Game Changer,Unknown,Telugu,te,2025-01-09,2.2747,4.919,/qtOGsZoLW7QceqKmsOy5nSM6Aik.jpg
+tmdb_1451078,Raakaasa,Unknown,Telugu,te,2026-04-03,2.6653,5.413,/sXwVJJMIPB4duU1mWbagt5ikUtq.jpg
+tmdb_148265,Eega,Unknown,Telugu,te,2012-07-05,2.428,7.146,/pX7fn4EZrg2YFlV4GNMIfHDOQZ6.jpg
+tmdb_1456196,Thella Kaagitham,Unknown,Telugu,te,2026-10-01,1.874,4.5,/siqVI5n20WTpE5C8u76pqRAHZxW.jpg
+tmdb_834654,Ante... Sundaraniki!,Unknown,Telugu,te,2022-06-10,2.4066,7.075,/yzMsEhiW8ip3hweLCnu48t4RdWD.jpg
+tmdb_1310969,Kalki 2898-AD: Part 2,Unknown,Telugu,te,,2.4257,0.0,/jFkZXnKCYJYFtx2D5dcspjgoZdD.jpg
+tmdb_1494621,Dada,Unknown,Telugu,te,2026-12-24,2.3699,0.0,/qrxrHMOzgaHHVUYyT3jYCYHBwwz.jpg
+tmdb_80804,Boss,Unknown,Telugu,te,2006-09-27,1.5099,4.0,/kvLfvCYinnXha7aix9isoYBzJsb.jpg
+tmdb_1442396,Nagabandham: The Secret Treasure,Unknown,Telugu,te,2026-07-02,2.205,4.5,/fsiQ0twZbmbLo0F2CDUt44riRxL.jpg
+tmdb_656908,Ramayana: Rise of a Legend,Unknown,Hindi,hi,2026-11-05,51.8502,7.391,/vBQ7wks68OhJKlb3RnXSl2yXBXK.jpg
+tmdb_1269325,Drishyam: The Conclusion,Unknown,Hindi,hi,2026-10-01,18.0352,7.8,/6IEboqn0dKnUbu1AlWPuXLzgEtu.jpg
+tmdb_1291608,Dhurandhar,Unknown,Hindi,hi,2025-12-05,15.7744,7.333,/o16feum0OhGVWqV4Y8IyNiWg79W.jpg
+tmdb_1489396,Eetha,Unknown,Hindi,hi,2026-12-04,13.1157,6.0,/fWyiD2s9bxwbpEv18FRDNNwStp4.jpg
+tmdb_1475768,Maatrubhumi:  May War Rest in Peace,Unknown,Hindi,hi,2026-12-04,9.9096,0.0,/tC1SLTB8IOvVDqAArFpU1uy8QBl.jpg
+tmdb_1209723,Yeh Prem Mol Liya,Unknown,Hindi,hi,2026-11-27,10.118,6.25,/f2XKJttm518cZMeUmOlC3cCZf0E.jpg
+tmdb_20453,3 Idiots,Unknown,Hindi,hi,2009-12-23,10.6504,8.006,/66A9MqXOyVFCssoloscw79z8Tew.jpg
+tmdb_1582770,Dhurandhar: The Revenge,Unknown,Hindi,hi,2026-03-18,9.1924,7.3,/ov8vrRLZGoXHpYjSY9Vpv1tHJX7.jpg
+tmdb_1145110,King,Unknown,Hindi,hi,2026-12-24,9.0091,0.0,/Aq5J3pzesN7WJLIzEkWD2b4FqV9.jpg
+tmdb_19404,Dilwale Dulhania Le Jayenge,Unknown,Hindi,hi,1995-10-20,8.7776,8.498,/lfRkUr7DYdHldAqi3PwdQGBRBPM.jpg
+tmdb_1709391,Hanuman Ansh,Unknown,Hindi,hi,2026-08-07,8.5288,7.979,/as2Y3zGUa2IUS3uAx2sh6Ano3es.jpg
+tmdb_1453407,Gajab Raat,Unknown,Hindi,hi,2026-10-23,8.8656,5.938,/e4N7M52cBbyi24xLga8yI6yt1u1.jpg
+tmdb_1141868,Tante Siska,Unknown,Hindi,hi,2023-06-02,6.8335,4.5,/ui5arpwdiTrnAJ3P5Ue6XPSBMQx.jpg
+tmdb_7508,Like Stars on Earth,Unknown,Hindi,hi,2007-12-20,6.4744,8.001,/puHRt6Raovm5ujGCdwLWvRv4NHU.jpg
+tmdb_360814,Dangal,Unknown,Hindi,hi,2016-12-21,6.972,7.869,/cJRPOLEexI7qp2DKtFfCh7YaaUG.jpg
+tmdb_1654581,Nayyi Navelli,Unknown,Hindi,hi,2026-10-16,6.0797,5.1,/aZEKuzGt7ObqoKjTM4kcMd0klYy.jpg
+tmdb_718833,Bokshi,Unknown,Hindi,hi,2026-12-04,6.1714,0.0,/iHYu4aCDIjnt6aa5WmKZvmDPJvh.jpg
+tmdb_297222,PK,Unknown,Hindi,hi,2014-12-18,5.5058,7.693,/z2x2Y4tncefsIU7h82gmUM5vnBJ.jpg
+tmdb_26022,My Name Is Khan,Unknown,Hindi,hi,2010-02-11,5.6987,8.034,/5Y36lCiNyyV71mjq6LavgiggbhT.jpg
+tmdb_10757,Kabhi Khushi Kabhie Gham,Unknown,Hindi,hi,2001-12-14,5.1017,7.671,/eJrD94E1msYEa0DygvkvdEKpChm.jpg
+tmdb_781732,Animal,Unknown,Hindi,hi,2023-12-01,6.2879,6.1,/hr9rjR3J0xBBKmlJ4n3gHId9ccx.jpg
+tmdb_872906,Jawan,Unknown,Hindi,hi,2023-09-07,5.7934,7.004,/jFt1gS4BGHlK8xt76Y81Alp4dbt.jpg
+tmdb_1029827,Drishyam 2,Unknown,Hindi,hi,2022-11-11,5.8844,8.039,/sACyr4aoAiOr97HvevgcxDmOYVL.jpg
+tmdb_1160018,KILL,Unknown,Hindi,hi,2024-07-03,4.9973,7.168,/m2zXTuNPkywdYLyWlVyJZW2QOJH.jpg
+tmdb_1645554,Dalimb,Unknown,Hindi,hi,2026-12-04,4.5572,6.5,/su4Wx92c6xsNk3HclhHxlaG1DWR.jpg
+tmdb_1163258,12th Fail,Unknown,Hindi,hi,2023-08-11,5.6433,7.948,/eebUPRI4Z5e1Z7Hev4JZAwMIFkX.jpg
+tmdb_1122030,Alpha,Unknown,Hindi,hi,2026-07-02,5.0631,5.175,/bPtRt3ajQ0EkyeQ1O6iJwAIi9Py.jpg
+tmdb_1303331,Dhamaal 4,Unknown,Hindi,hi,2026-07-10,4.4629,4.029,/qUkP6Njgg1RQGMkmNcfsnmFET1e.jpg
+tmdb_1241634,Saiyaara,Unknown,Hindi,hi,2025-07-18,4.5227,6.354,/hQBIsi3ZfBYEayMc3GhcEmJVkss.jpg
+tmdb_1378537,Mirzapur: The Movie,Unknown,Hindi,hi,2026-09-03,4.2932,7.25,/tCyTNhOv8NB1iK3U95spJdCaQED.jpg
+tmdb_864692,Pathaan,Unknown,Hindi,hi,2023-01-25,4.1598,6.333,/arf00BkwvXo0CFKbaD9OpqdE4Nu.jpg
+tmdb_8079,Om Shanti Om,Unknown,Hindi,hi,2007-11-07,4.0184,7.112,/oArsQTD4bPPMtRjqr03SO9W6phF.jpg
+tmdb_1081422,Kunwari Dulhan,Unknown,Hindi,hi,1991-01-01,3.7841,0.0,/uYNadPUxOtyaMetqz0zhOtueTz1.jpg
+tmdb_352173,Drishyam,Unknown,Hindi,hi,2015-07-30,3.6626,7.6,/gIClWRv5OSe8rl5Koi0AeUcCZ9Z.jpg
+tmdb_1239134,Bhooth Bangla,Unknown,Hindi,hi,2026-04-16,3.4868,5.574,/ArIS4vwUxdhm3j7tsTHmffdfU8W.jpg
+tmdb_4251,Veer-Zaara,Unknown,Hindi,hi,2004-11-12,3.4876,7.485,/j267YqLvKAHeyykTflxzpgVgviQ.jpg
+tmdb_1510775,Gunmaaster G9,Unknown,Hindi,hi,2026-11-27,3.5549,7.0,/pmJorxOA59nc6u5xiPhQm9QZOPs.jpg
+tmdb_1431068,Main Vaapas Aaunga,Unknown,Hindi,hi,2026-06-11,3.6018,7.514,/wHTNsZxvlfRAndc52hGlbdCUXKS.jpg
+tmdb_4254,Kal Ho Naa Ho,Unknown,Hindi,hi,2003-11-27,3.22,7.5,/zhMI6I0kSLnewTMwE0A8Tz3Cj2f.jpg
+tmdb_1215889,Daayra,Unknown,Hindi,hi,2026-09-18,3.5286,6.214,/eAsR8oCZGCOqaxDVt0c0WrRFjrn.jpg
+tmdb_11854,Kuch Kuch Hota Hai,Unknown,Hindi,hi,1998-10-16,3.3871,7.468,/5FmtHHDGPofW5Zjns1EM1D8503c.jpg
+tmdb_1451944,Lust Stories 3,Unknown,Hindi,hi,2026-09-18,3.5395,5.75,/cLA83DD1qMEBwbRIYXf29RKjMja.jpg
+tmdb_1493572,Parivarik ManuRanjan,Unknown,Hindi,hi,2026-11-12,3.3142,4.0,/2gKGkD0pN2Ss9LrHA6tv5hEjHOs.jpg
+tmdb_784651,Fighter,Unknown,Hindi,hi,2024-01-24,3.6255,6.091,/zqFuriKJ6pYDvf72kXNLONnuE8k.jpg
+tmdb_56969,Tere Naam,Unknown,Hindi,hi,2003-08-15,3.5358,6.491,/sMTmDhoB7QFf2A4267zzXmi9S8a.jpg
+tmdb_1484913,Ikka,Unknown,Hindi,hi,2026-07-10,3.5711,5.887,/fp5EAKE8nTx402n1fWz55QsuYY9.jpg
+tmdb_1389172,Reporting Live,Unknown,Hindi,hi,2026-10-09,3.1801,7.231,/xVabS4lTi6IMscr2FOucxydE6ZD.jpg
+tmdb_1654566,Vibe,Unknown,Hindi,hi,2026-09-17,3.2736,6.2,/y6S1EYJvM8r2kz11RmPa72XLe8S.jpg
+tmdb_1727033,BOMBAY STORIES,Unknown,Hindi,hi,2026-09-28,3.9476,4.0,/7SeNqtIi5lpVzs9GAcErgXqkmkU.jpg
+tmdb_534780,Andhadhun,Unknown,Hindi,hi,2018-10-05,3.3832,7.614,/cAtK4YBeVxObK9mZqQfNaVWAFAM.jpg
+tmdb_1375156,Udta Teer,Unknown,Hindi,hi,2026-10-23,3.5317,6.357,/tvICKypVlW7Iio4KVs7NousbSKi.jpg
+tmdb_1383072,Mahavatar Narsimha,Unknown,Hindi,hi,2025-07-25,3.6926,7.365,/wfGTnnP35bWCd8iOtmKa2Hy7MAQ.jpg
+tmdb_432527,Padmaavat,Unknown,Hindi,hi,2018-01-25,3.2,6.891,/1z7Joe8PtJXo2R9aVdiXXE7q2H8.jpg
+tmdb_1136736,Lust Stories 2,Unknown,Hindi,hi,2023-06-29,3.1683,5.615,/p5x729JI6wZs9hCqX7tc7oH87ih.jpg
+tmdb_1109086,War 2,Unknown,Hindi,hi,2025-08-13,3.6786,5.905,/2Yc8Kl2ldPpDzLrG2M5Ddv62FXB.jpg
+tmdb_192558,Aashiqui 2,Unknown,Hindi,hi,2013-04-26,3.5445,6.863,/z18DWXBRxn3kz00sIVhC7ZK39Qm.jpg
+tmdb_1416391,Toaster,Unknown,Hindi,hi,2026-04-15,3.2334,5.854,/cbYyWHc1dL1bfwEJbaMYDYKgWG2.jpg
+tmdb_1306845,Jaat,Unknown,Hindi,hi,2025-04-10,3.2328,6.338,/guTflsCTgLNqTbpHTi9gJANk1Rf.jpg
+tmdb_1355228,Gandhari,Unknown,Hindi,hi,2026-09-03,2.8533,7.23,/hCHei97aPYCCsh4vicz9X0wmdFV.jpg
+tmdb_496331,Brahmāstra Part One: Shiva,Unknown,Hindi,hi,2022-09-08,3.3543,6.209,/x61qdvHIsr9U53FwoLVDQqAGur0.jpg
+tmdb_1402181,Scene,Unknown,Tamil,ta,2026-11-05,168.1956,7.575,/kfc4w3OX8QsFm8f9MPUdmGheNl3.jpg
+tmdb_1234139,Jailer 2,Unknown,Tamil,ta,2026-10-14,21.8168,7.489,/upwdEyhhYZ7pT2hD535fr2MGfpx.jpg
+tmdb_1327835,Mookuthi Amman 2,Unknown,Tamil,ta,2026-11-06,19.9361,4.5,/48gNsyQg8CCTdcGEcqIdXiZWqIu.jpg
+tmdb_1384528,O.M: Operation Mole,Unknown,Tamil,ta,2026-11-19,10.805,7.857,/mDZvQNZbDe61PVkx6jTRWh1I4OQ.jpg
+tmdb_1515729,Blast,Unknown,Tamil,ta,2026-05-28,10.7931,7.8,/mZZBUaAXSeEeO3RovqJssBQyxfK.jpg
+tmdb_1700973,Rajan Vagaiyaraa,Unknown,Tamil,ta,,9.3842,0.0,/zAU3UnCVoRIpZKH7VODwONxXiv1.jpg
+tmdb_1408162,Vishwanath & Sons,Unknown,Tamil,ta,2026-08-14,7.0316,6.926,/f5yXF2vBOxZcPxvw1P7kXXqOVFV.jpg
+tmdb_921711,Tamil Rockers,Unknown,Tamil,ta,2021-12-31,7.0083,4.2,/hOoMQIANxXhRUPkrtSYHYuZaFSm.jpg
+tmdb_1503283,Makkal Kaavalan,Unknown,Tamil,ta,2026-12-04,6.843,7.8,/vlMckLoefoqzdeI6YqhcYyYS6Wz.jpg
+tmdb_1213227,Train,Unknown,Tamil,ta,2026-12-04,6.4011,8.0,/kdR0jx7i8AmRn3UijWLb9j7osi2.jpg
+tmdb_1367220,Karuppu,Unknown,Tamil,ta,2026-05-14,6.3844,6.354,/4KZXlZ5tTT6ghbW77gS4hSLkCd7.jpg
+tmdb_1088615,Anaagarigam,Unknown,Tamil,ta,2011-11-26,5.9815,8.0,/jIgp8rJNMcISZfXmeIKjn0qf0Nr.jpg
+tmdb_1310458,Saayavanam,Unknown,Tamil,ta,2025-12-19,5.8792,0.0,/tSuqCq3YYLS8VOdiU9ikKOBs5Tz.jpg
+tmdb_1680033,Appa Kutty,Unknown,Tamil,ta,2026-11-20,5.6547,10.0,/6h0XuDkjNOTYpmdMop5nDrBREum.jpg
+tmdb_1118224,Maharaja,Unknown,Tamil,ta,2024-06-14,5.1162,7.759,/s0m4TM1XRAftQStgKpw024RvkJo.jpg
+tmdb_1465943,Mandaadi,Unknown,Tamil,ta,2026-09-10,5.0853,7.433,/jLVMvJAmnVRo2lzbqtGiecLzPLy.jpg
+tmdb_1515692,Baththa,Unknown,Tamil,ta,2026-10-01,4.9757,8.0,/7wHBYs8HHmTGe4nXLpMEAoDSK2o.jpg
+tmdb_1479832,DC,Unknown,Tamil,ta,2026-08-06,4.9573,7.553,/8k71CD24GIAmEFgHYRhqFvwbXH8.jpg
+tmdb_1685882,Modha Rathri,Unknown,Tamil,ta,2026-08-21,4.5101,7.304,/3VuNFeniljhEe9MDW12MnDbETgH.jpg
+tmdb_1578079,Dorothy,Unknown,Tamil,ta,2026-09-25,4.4685,8.071,/o3r5DmWhOKdFmeIUoRJj4CvCqOP.jpg
+tmdb_1235877,Jana Nayagan,Unknown,Tamil,ta,2026-07-22,4.4826,4.828,/jt8pfSIdi47YpFMMWVRr8w5u2S0.jpg
+tmdb_1088602,Shanthi Appuram Nithya,Unknown,Tamil,ta,2011-06-10,3.7255,4.0,/okr8zGwzIuEKmCxWtyNXiirZrho.jpg
+tmdb_949229,Leo,Unknown,Tamil,ta,2023-09-18,3.9289,6.844,/2XUHC4lp3tDsgfFLFygNZ2x2Um9.jpg
+tmdb_1432631,Idhayam Murali,Unknown,Tamil,ta,2026-07-10,3.6374,5.9,/iZzR7fYiJ3bGew8liRPxipPDEfj.jpg
+tmdb_191735,Singam 2,Unknown,Tamil,ta,2013-07-05,4.4556,5.848,/oxOHwGB986pmFYrGnDaSGQWFTDK.jpg
+tmdb_937020,Jailer,Unknown,Tamil,ta,2023-08-10,3.8837,6.615,/pTmMxAHqX4vsIDE6HPPxOR0Q6TN.jpg
+tmdb_358357,Kondattam,Unknown,Tamil,ta,1998-02-06,3.7601,6.5,/vApeAis2AF7o7OhDqBlU5pg3OQ1.jpg
+tmdb_1259024,Good Bad Ugly,Unknown,Tamil,ta,2025-04-09,3.3608,5.653,/8DbYYluzdiGDAZzsaP7DWGbwfLd.jpg
+tmdb_1433117,Kara,Unknown,Tamil,ta,2026-04-30,4.0,5.952,/uIrFdMWlJFdc1jPBP9bxeaISCDj.jpg
+tmdb_1542352,Youth,Unknown,Tamil,ta,2026-03-19,3.3612,6.833,/odMKGyeC2rGuvr3Yy7S8txD0sFx.jpg
+tmdb_1593350,Haiku,Unknown,Tamil,ta,2026-10-23,3.1251,7.5,/7kdhwEauV07gbHXdlBtVp6AhqZk.jpg
+tmdb_1318304,Once More,Unknown,Tamil,ta,2026-08-28,3.0472,0.0,/ljk9oaU1AtLYZWULmNLtJdtAKzX.jpg
+tmdb_743563,Vikram,Unknown,Tamil,ta,2022-06-02,3.0556,7.635,/774UV1aCURb4s4JfEFg3IEMu5Zj.jpg
+tmdb_1596658,Hello Kadhal,Unknown,Tamil,ta,2026-12-04,3.1865,0.0,/ufqNEYT11OwcQDwS4FvM5zZruCm.jpg
+tmdb_1153399,Coolie,Unknown,Tamil,ta,2025-08-13,3.341,6.151,/kr36awqmziEI5mfUElsHB0pj9zP.jpg
+tmdb_1273049,Dragon,Unknown,Tamil,ta,2025-02-21,3.0469,7.341,/vKNJPuejtE6Xrp6RK6LKsQcbL8L.jpg
+tmdb_1508564,With Love,Unknown,Tamil,ta,2026-02-06,2.9879,6.792,/mKVSozOhy9to5AFfIX1tsDDFrFK.jpg
+tmdb_148284,Enthiran,Unknown,Tamil,ta,2010-10-01,2.5721,6.6,/hai6CSCLxULO1RThjDP3lWAqOtQ.jpg
+tmdb_1317872,Sardar 2,Unknown,Tamil,ta,2026-09-10,2.8106,4.9,/muGsRtsNrG1gnlF2fPYrBa4TGlr.jpg
+tmdb_927342,Amaran,Unknown,Tamil,ta,2024-10-31,2.4964,7.396,/kcspKUpofalIuPgAndZOMJz0hwg.jpg
+tmdb_1321108,Dude,Unknown,Tamil,ta,2025-10-17,2.7614,5.517,/oLUbL4RtynlTtKd1byseeOCkIZO.jpg
+tmdb_1265827,Retro,Unknown,Tamil,ta,2025-04-30,2.5296,6.193,/505IHyFUTxvim6LZmn9TMkOjkqr.jpg
+tmdb_78958,Vaanchinathan,Unknown,Tamil,ta,2001-01-14,2.7571,4.7,/e87AYobsbiEJvjGOnBQP8HVaiPf.jpg
+tmdb_1431738,Anbil Avan,Unknown,Tamil,ta,2026-10-02,2.6495,6.1,/2cN2WjL4xQvbJIhxSjGmhXL41rX.jpg
+tmdb_1510769,29,Unknown,Tamil,ta,2026-05-08,2.3667,6.6,/aQZ4OxzaYTN7cRN7fALi9BhPucp.jpg
+tmdb_1123806,Ilakkanam,Unknown,Tamil,ta,2006-12-22,2.6554,0.0,/8OUr58JT4Wdo1DG8sHeyO66Zuuj.jpg
+tmdb_855400,Jai Bhim,Unknown,Tamil,ta,2021-11-02,2.3824,7.452,/ehybiOtBUtrMkmtB39zQEtq1Jie.jpg
+tmdb_373449,2.0,Unknown,Tamil,ta,2018-11-29,2.5887,5.844,/utIyGFUTK9miZxBx53jzJZfqc7R.jpg
+tmdb_1509599,Gatta Kusthi 2,Unknown,Tamil,ta,2026-07-03,2.3551,5.375,/5U8MWIk9XZ60NALyOTpyX7vXIR7.jpg
+tmdb_1618200,The Dark Heaven,Unknown,Tamil,ta,2026-09-18,2.4568,1.0,/xFr0Q7j2JmOwBJnvImIgTAWBk4U.jpg
+tmdb_865455,Veerasamy,Unknown,Tamil,ta,2007-02-02,2.8121,0.0,/mTd0XxMMRKCIMbySMRgYMeQ9ray.jpg
+tmdb_1655020,जॉन डो,Unknown,Tamil,ta,2026-11-13,2.3087,7.0,/hitsDI6jkuuJRdbC8KZPHeGaqb9.jpg
+tmdb_809437,Kadhal Kadhai,Unknown,Tamil,ta,2009-07-17,2.628,0.0,/c9B2stal5IBz7B41Mk1D4Kd18vN.jpg
+tmdb_1045021,Thug Life,Unknown,Tamil,ta,2025-06-04,2.2989,5.0,/jH2wFFESmlPgfqO5LgCMVFJymFY.jpg
+tmdb_1381973,Oru Iyakkunarin Kadhal Diary,Unknown,Tamil,ta,2017-06-02,2.2176,0.0,/tpZsRKwk66zl8Rh91acMVgbRMJR.jpg
+tmdb_1538457,Meesaya Murukku 2,Unknown,Tamil,ta,2026-09-25,1.9147,6.143,/r86ozGJdc85H0rWLnqhEBOqajsq.jpg
+tmdb_896453,Flashback,Unknown,Tamil,ta,2025-09-05,1.9117,3.0,/rH3Svoode1JouAuns60wZqFn6gO.jpg
+tmdb_1602337,Parimala and Co,Unknown,Tamil,ta,2026-06-05,2.401,6.176,/hy9HMXxbjh1fPsWKlVaxo45Ajl.jpg
+tmdb_757545,Mookuthi Amman,Unknown,Tamil,ta,2020-11-14,2.3769,5.696,/4Dra3OG3hmezurQoX5UOI8Mholv.jpg
+tmdb_1489543,G.D.N,Unknown,Tamil,ta,2026-08-07,2.1059,6.2,/aAbvbKbNU6YyYDZ5ntSQcOygliw.jpg
+tmdb_1213243,Toxic,Unknown,Kannada,kn,2026-08-26,12.5802,7.356,/5RTd3YCLWbEhbe9OXRuNX3pbT5U.jpg
+tmdb_1735270,Premada Oorali,Unknown,Kannada,kn,2026-09-25,3.8004,5.0,/nAMwb1aaQ9F6e2ZfiDtNFfhtfa.jpg
+tmdb_564147,K.G.F: Chapter 1,Unknown,Kannada,kn,2018-12-20,4.1592,7.505,/ltHlJwvxKv7d0ooCiKSAvfwV9tX.jpg
+tmdb_587412,K.G.F: Chapter 2,Unknown,Kannada,kn,2022-04-14,4.4389,7.447,/khNVygolU0TxLIDWff5tQlAhZ23.jpg
+tmdb_962640,K.G.F: Chapter 3,Unknown,Kannada,kn,,3.4816,0.0,/ex2zyM6LVd31h9TlAi9RaR7QARK.jpg
+tmdb_1103473,KD – The Devil,Unknown,Kannada,kn,2026-04-30,2.5828,5.333,/nEuEMJrnLBneE9tJlmzbhCFLu95.jpg
+tmdb_1462356,Crazy Loka,Unknown,Kannada,kn,2012-06-08,2.0126,0.0,/1SHeteLR0sX1ZvVoOFrctKjl4AD.jpg
+tmdb_1083637,Kantara - A Legend: Chapter 1,Unknown,Kannada,kn,2025-10-02,2.878,7.277,/hCxdcaRK6jmwnwjitYRejVCU1P0.jpg
+tmdb_858485,Kantara,Unknown,Kannada,kn,2022-09-30,2.1535,7.161,/jIsKmkxMzdCZ0Ux1GVSnu8m6Na6.jpg
+tmdb_1510339,Mark,Unknown,Kannada,kn,2025-12-25,1.7095,4.0,/6LTDv6XHiHN0N77QIFg2tidVvhh.jpg
+tmdb_634120,777 Charlie,Unknown,Kannada,kn,2022-06-10,1.3843,7.616,/qArPmXH0aWsT3SEtYl8XrU2Oz48.jpg
+tmdb_1823142,Hatamari Hennu Kiladi Gandu,Unknown,Kannada,kn,1992-01-01,1.4564,0.0,
+tmdb_376074,Porki,Unknown,Kannada,kn,2010-01-28,1.0232,4.8,/8g3yR3yKG0qqpv5wt3xJ0jx1o4c.jpg
+tmdb_1263040,The Pride of Bharat: Chhatrapati Shivaji Maharaj,Unknown,Kannada,kn,,1.1694,0.0,/A4DaAilEzMr9FqNdgPz0KHrakK3.jpg
+tmdb_777292,Bagheera,Unknown,Kannada,kn,2024-10-31,1.6729,5.463,/1oyfAHvzk95XCHdQDFvpYgqvLUd.jpg
+tmdb_865243,Chapala Chennigaraya,Unknown,Kannada,kn,1990-01-18,1.2712,0.0,/gfqKj96PqJz0LQfEFlSMAuEpmxL.jpg
+tmdb_861451,Martin,Unknown,Kannada,kn,2024-10-11,1.3159,4.3,/rmCJCFrEwPC0u0Y1smihwDo4Cf1.jpg
+tmdb_306383,Gajakessari,Unknown,Kannada,kn,2014-05-23,1.1177,5.286,/m62r3Lo4VC9GLWHQPQgJDvDID9n.jpg
+tmdb_304093,Mayor Prabhakar,Unknown,Kannada,kn,1994-01-01,1.3464,0.0,
+tmdb_519909,Santhu Straight Forward,Unknown,Kannada,kn,2016-10-28,1.0207,5.0,/y9zNY9X8BkkL9POrPw3S6Gnp9bp.jpg
+tmdb_419586,Ondanondu Kaladalli,Unknown,Kannada,kn,1979-10-12,1.0543,7.0,/2imPEDOu1bRRdImRenBABGgvmos.jpg
+tmdb_683876,Kabzaa,Unknown,Kannada,kn,2023-03-17,0.9175,4.4,/ubRuwAHyB0cEfI15zPd6G0Lwutv.jpg
+tmdb_673779,Roberrt,Unknown,Kannada,kn,2021-03-11,1.3543,3.0,/gBCkf1rk9KyJt9o6wC866BM6WWi.jpg
+tmdb_634077,Avane Srimannarayana,Unknown,Kannada,kn,2019-12-27,1.1798,7.257,/7jGwLOWt71WPfBmkp3YBpxJPbno.jpg
+tmdb_1139698,Toby,Unknown,Kannada,kn,2023-08-25,1.0821,7.0,/duuhplJUxzKqpX54F96igKddvLW.jpg
+tmdb_1510465,Sri Ram,Unknown,Kannada,kn,2003-06-05,1.2417,0.0,/7gzDomUbBcr1WUcgmT3Cy8hGUSR.jpg
+tmdb_723567,Love Mocktail 2,Unknown,Kannada,kn,2022-02-11,0.9941,6.0,/u2U7XpEzlFq3x3C0bjRzOo3rhg.jpg
+tmdb_1472040,Bili Hendthi,Unknown,Kannada,kn,1975-01-01,0.8268,0.0,/3U2gefkXe3bODFHSqkrO1LEszps.jpg
+tmdb_1509740,Shivanaga,Unknown,Kannada,kn,1992-11-14,1.1804,0.0,/rZsI3KgcISBG0IXdVERcwBTiAMh.jpg
+tmdb_1382160,45,Unknown,Kannada,kn,2025-12-25,1.0517,6.0,/sfYdbHP1pYu0pvw0uIE7HOjMVSh.jpg
+tmdb_454113,Raajakumara,Unknown,Kannada,kn,2017-03-24,0.9436,6.2,/wKeNtevgktFGVlMfgzBMlJzHsNq.jpg
+tmdb_303056,Digvijaya,Unknown,Kannada,kn,1987-05-27,0.9999,0.0,/iZ5HkDrHCzhfveHe14kbaUqQjIj.jpg
+tmdb_1553046,Kamala,Unknown,Kannada,kn,1979-07-24,0.8554,0.0,/wTGMbvjtmzD0q4MsbLphQzhRGNB.jpg
+tmdb_1558604,Jaggu,Unknown,Kannada,kn,1983-04-04,1.0942,0.0,/1nu8gJlcozlOtTtK9iuiuav4wiz.jpg
+tmdb_1558593,Aasha,Unknown,Kannada,kn,1983-02-10,1.0519,0.0,/qTqUQB7R3S4UznFauUcCwr8kiSe.jpg
+tmdb_680334,Vikrant Rona,Unknown,Kannada,kn,2022-07-28,0.8282,6.09,/jq1yH1pT8VMZONLMTgOFUDgitNh.jpg
+tmdb_1731799,Premagni,Unknown,Kannada,kn,1989-12-19,1.2706,0.0,/gayzwuuVpRHHbiqwUU2xn6cQxqk.jpg
+tmdb_1579513,Aapadbandhava,Unknown,Kannada,kn,1987-12-14,0.7523,0.0,/8z8IIV1JyFN4zpuZX9iAF2OU4Q0.jpg
+tmdb_1638744,Sarala Subbarao,Unknown,Kannada,kn,2026-02-20,1.075,0.0,/qeJydXBGQa9lPRnQ0TGR7y4qXIP.jpg
+tmdb_322223,Navibbaru Namagibbaru,Unknown,Kannada,kn,1993-11-10,1.0781,0.0,/dMa33oF7WVecK73jH9RivfQaUBa.jpg
+tmdb_1782793,Marriage Party,Unknown,Kannada,kn,2026-12-04,0.8138,0.0,/iZJXnO4WKkoKwJ5osLH5iPzMW6I.jpg
+tmdb_468799,Dandupalya 3,Unknown,Kannada,kn,2018-02-02,0.8731,0.0,/omBNIYLBEHKslOwE3Dg2WSuM6Kl.jpg
+tmdb_607294,Pailwaan,Unknown,Kannada,kn,2019-09-12,0.9192,6.0,/umWoSbujUE3iyrBjDxstuNapu0m.jpg
+tmdb_1734465,Premakke Sai,Unknown,Kannada,kn,2001-10-05,1.0554,0.0,
+tmdb_423190,Tyson,Unknown,Kannada,kn,2016-04-03,0.891,5.0,/vp8XNaetJ7BgVCpj9duWuOkD3rH.jpg
+tmdb_1070983,Kiccha,Unknown,Kannada,kn,2003-04-11,1.101,0.0,/fIaPgV4WHZfOksIlhhX9zKWmezU.jpg
+tmdb_1734726,America America 2,Unknown,Kannada,kn,2026-09-10,0.8214,0.0,/5ou1egzeC9ASFj36cj73FXSMdPk.jpg
+tmdb_518302,Chamak,Unknown,Kannada,kn,2017-12-29,0.7459,6.409,/zphqHa8sTKAQ4VNXHPQBN5AoRun.jpg
+tmdb_1837212,Lakshmiputhra,Unknown,Kannada,kn,2026-11-27,1.035,0.0,/qO5xIFdpwXNnSBtX3K55ItUGwln.jpg
+tmdb_357854,Aishwarya,Unknown,Kannada,kn,2006-09-15,0.8011,5.0,/tVxqsk6zfsS7KN8eBTCgQD0grrL.jpg
+tmdb_267618,Googly,Unknown,Kannada,kn,2013-07-19,0.8907,6.267,/msmmN0U0Pp9eZsxwiMlj9MIlAAm.jpg
+tmdb_571988,Bangara so Bangarada Manushya,Unknown,Kannada,kn,2017-05-19,0.875,7.0,/zGLFKOQfXa6M2v2VeuYgrrvb4bP.jpg
+tmdb_1819419,Jailer Jagannath,Unknown,Kannada,kn,1994-05-12,1.1052,0.0,/z2io2VeKYrjkO0yXil2RkpjTgIC.jpg
+tmdb_581933,Natasaarvabhowma,Unknown,Kannada,kn,2019-02-07,0.9154,7.3,/piqk0ZpRtn7pZEfLRvPFOyZm33p.jpg
+tmdb_328370,Drishya,Unknown,Kannada,kn,2014-06-20,0.6853,7.714,/iKKbmZdahp6zeXgQFGXp9E92rN8.jpg
+tmdb_788106,Pogaru,Unknown,Kannada,kn,2021-02-19,0.7674,3.8,/iKulrSnAylrwOvXOYmJsHGTb4r1.jpg
+tmdb_1647712,Shesha 2016,Unknown,Kannada,kn,2026-03-06,0.8138,0.0,/g3MKavT8VNBdkvI8ln9h7jpbaj3.jpg
+tmdb_627425,Masti,Unknown,Kannada,kn,2007-05-04,1.03,0.0,/yvDWOYSrTcCavRRpyYE3b9ktTva.jpg
+tmdb_1735403,Brindavihari,Unknown,Kannada,kn,2026-11-20,0.874,0.0,/92bmvgVFOtLailapv5EssB5xPbe.jpg
+tmdb_587443,Rocky,Unknown,Kannada,kn,2008-12-25,0.6371,3.0,/3YYY6T9HnPs8HJL0E12zpAzNdEx.jpg
+tmdb_1544847,Pradhama Drishtiya Kuttakkar,Unknown,Malayalam,ml,2026-09-11,10.3266,6.091,/zrvnu0M5NkO7aniAhfLYi3xGK7E.jpg
+tmdb_1654912,Mayan - Chapter 1,Unknown,Malayalam,ml,2026-12-03,6.237,5.5,/fuJCtKp5eoNNJR00mzrxKXVAOFZ.jpg
+tmdb_1250502,I'm Game,Unknown,Malayalam,ml,2026-09-03,6.1851,6.4,/pHek88ShMFFkueZ6GsrfsN0sc2L.jpg
+tmdb_1508168,Bethlehem Kudumba Unit,Unknown,Malayalam,ml,2026-08-21,4.5296,8.3,/uaSZiH6yoGaVJcqzKtrfSkqDuHX.jpg
+tmdb_1533928,Bachelor Party D'eux,Unknown,Malayalam,ml,2026-11-19,4.4654,7.0,/l6vgYddcWa76ZnRmVBLEwXfbMiu.jpg
+tmdb_1740967,Orijinal,Unknown,Malayalam,ml,2026-10-23,4.2133,6.2,/6awkjiQxV4y8R19cDuHvBg85iyK.jpg
+tmdb_1036081,Khalifa: The Ruler,Unknown,Malayalam,ml,2026-08-20,4.1142,5.219,/3HOC3omTbl7lB9gxKu7uCEpOtuC.jpg
+tmdb_1260210,Aadu 3,Unknown,Malayalam,ml,2026-03-19,4.0322,6.5,/3yqreNY1f4iOXX0vBAqY64ZvxiV.jpg
+tmdb_1733518,Bouma,Unknown,Malayalam,ml,2026-11-12,4.0183,5.3,/l526Yk6NJeEhxSx9dmRMPOwt3tT.jpg
+tmdb_927547,All We Imagine as Light,Unknown,Malayalam,ml,2024-09-21,3.3366,6.865,/ruImrzB4POsrgwCMozmOBV67zs5.jpg
+tmdb_912378,Dridam,Unknown,Malayalam,ml,2026-05-08,3.2923,5.643,/9JqWaizfeplMDEZGuJAZZUO4Xtp.jpg
+tmdb_1186350,Marco,Unknown,Malayalam,ml,2024-12-20,3.1958,6.526,/il3ao5gcF6fZNqo1o9o7lusmEyU.jpg
+tmdb_1704200,Hail Mary,Unknown,Malayalam,ml,2026-11-26,3.1261,7.0,/3AwDx1ltLo7ueIe625XyfBeVuu1.jpg
+tmdb_441182,Godha,Unknown,Malayalam,ml,2017-05-19,3.0646,6.9,/gzacK6MbJQAzwEFQPKPWmXngNnE.jpg
+tmdb_847742,Drishyam 3,Unknown,Malayalam,ml,2026-05-20,2.9819,6.177,/456FlpiU1iOBnaOxSd783QhZKWw.jpg
+tmdb_1612811,Disco,Unknown,Malayalam,ml,2026-11-06,2.8977,0.0,/yZ3AeO4bGYkSVT4onkAbLPTOSXe.jpg
+tmdb_1504729,Athimanoharam,Unknown,Malayalam,ml,2026-12-24,2.8868,0.0,/8scCVhfIqWxc8SO3rwtcoQfxUoy.jpg
+tmdb_1248251,Mollywood Times,Unknown,Malayalam,ml,2026-06-05,2.7937,6.568,/zUBCBtMsQ8dxnhJhhng4C8U80IU.jpg
+tmdb_1522435,Merri Boys,Unknown,Malayalam,ml,,2.7838,0.0,/6vMGXwPu7nMTv5uoLmY1wzzBtOi.jpg
+tmdb_1555984,Prempaatta,Unknown,Malayalam,ml,2026-11-27,2.7802,0.0,/kbNRSO0EUGQCva5mKh0iLbmTNMI.jpg
+tmdb_1300501,Patriot,Unknown,Malayalam,ml,2026-05-01,2.9972,6.575,/5LHrtudEt6Mh6VlfGHoYqqjVOHV.jpg
+tmdb_1290190,Lokah Chapter 1: Chandra,Unknown,Malayalam,ml,2025-08-28,3.0064,7.285,/nRn6is4m5sikO1rSoCoRT2rYtXB.jpg
+tmdb_1149791,Premalu,Unknown,Malayalam,ml,2024-02-09,2.8728,7.839,/uPpmBjY3znUqGY8kYwI5xvOrSc0.jpg
+tmdb_1588472,L&O - Law and Order,Unknown,Malayalam,ml,2026-09-18,2.5578,0.0,/kOxmjIcNGx5Yq7Nms4oLWNDWrr1.jpg
+tmdb_1752428,Paathira Kurukkan,Unknown,Malayalam,ml,2026-12-11,2.528,0.0,/tru2W9xDeHLejVNRCwoLv1Umw38.jpg
+tmdb_472221,The Goat Life,Unknown,Malayalam,ml,2024-03-28,2.4767,7.388,/l7z3Skv1xLASnUt0whC4IInaXt0.jpg
+tmdb_1545486,Unmadham,Unknown,Malayalam,ml,2026-07-31,2.1962,6.167,/6AIMHBUY6PCHVYASWZ0GcTA9Kph.jpg
+tmdb_1510767,Athiradi,Unknown,Malayalam,ml,2026-05-14,2.1223,6.525,/vbYoC9wmfo2w7EDVXYrnX4PRBWr.jpg
+tmdb_869152,Titans,Unknown,Malayalam,ml,2026-10-22,1.9383,0.0,/sjVZFosphZzsiTHjMaUM5aR9Lrt.jpg
+tmdb_922673,The Third Murder,Unknown,Malayalam,ml,2026-10-02,2.1136,4.0,/jNKwDvLdx81UqY4KVl0KybtSTqo.jpg
+tmdb_1290035,Avaraachan & Sons,Unknown,Malayalam,ml,2026-10-02,2.4212,5.6,/xFCMObAyeWE7iWFH30XNiOjcWsv.jpg
+tmdb_1179380,Cosmic Samson,Unknown,Malayalam,ml,2026-11-27,2.1324,4.833,/bLZt3m1itByeC8PubRkRQ3Lmqey.jpg
+tmdb_1410937,Balan - The Boy,Unknown,Malayalam,ml,2026-06-19,2.4338,7.65,/boKxdR9tgXfkazf6yWgiDdleBy0.jpg
+tmdb_1336770,Vaazha II,Unknown,Malayalam,ml,2026-04-02,1.9695,7.5,/1yLZ7kExd0UGGbaZW4LxmYD4OIf.jpg
+tmdb_1576369,Bharathanatyam 2 Mohiniyattam,Unknown,Malayalam,ml,2026-04-10,2.0828,7.786,/lsg0IxNQCUxKqs63YjturEuY0qQ.jpg
+tmdb_657644,Minnal Murali,Unknown,Malayalam,ml,2021-12-16,2.2696,7.171,/efetKFDyptrRpoHBb103Tg3Auw5.jpg
+tmdb_1469458,Sambhavam Adhyayam Onnu,Unknown,Malayalam,ml,2026-03-06,2.1146,7.192,/4ASKGsPMbzChx0YX5Pqc9HFXQm3.jpg
+tmdb_585261,Virus,Unknown,Malayalam,ml,2019-06-07,2.331,7.4,/fd8BJ1j5BzaC9McYRW98PmeqkHo.jpg
+tmdb_1516501,Prathichaya,Unknown,Malayalam,ml,2026-03-23,1.9101,4.5,/4VD2H8ZwFDORWCaYS5TbhMVPdAv.jpg
+tmdb_1166133,Bramayugam,Unknown,Malayalam,ml,2024-02-15,1.9258,7.644,/snQLwRrfQAl5YFKVefZq9Lbscki.jpg
+tmdb_1339676,"I, Nobody",Unknown,Malayalam,ml,2026-07-09,2.0045,5.7,/xBiqrT3ZIyjJorVsyQdt3P1wQOX.jpg
+tmdb_526651,Pilots,Unknown,Malayalam,ml,2000-01-01,2.0016,6.0,/pcS300jCVL3I80Ij4BUMaC8S5sk.jpg
+tmdb_1065834,Kattalan,Unknown,Malayalam,ml,2026-05-14,1.9869,5.55,/53FATyQirV8BuBcrsQMGPvGKgCu.jpg
+tmdb_244049,Drishyam,Unknown,Malayalam,ml,2013-12-19,1.9633,7.6,/gPBldHTnqpgsrnDnSrAlFwE6Q1t.jpg
+tmdb_341895,Premam,Unknown,Malayalam,ml,2015-05-29,1.9554,7.6,/wfMgsfDrtouYOM6MbrkHtU96Xij.jpg
+tmdb_1616268,Aroopi,Unknown,Malayalam,ml,2026-07-03,1.9425,1.3,/yLDuHm2QgsNHuENoBvOlDKRwMyF.jpg
+tmdb_959894,Pallichattambi,Unknown,Malayalam,ml,2026-04-15,1.938,5.2,/kT8sH49Yhn4QBzNJvrL0wUglE06.jpg
+tmdb_1829154,Crimson Pier,Unknown,Malayalam,ml,,1.8877,0.0,
+tmdb_318773,Pachakuthira,Unknown,Malayalam,ml,2006-04-14,1.8635,4.4,/2p3EJvwnrraTyfbip50s68mYFSK.jpg
+tmdb_950075,Sookshmadarshini,Unknown,Malayalam,ml,2024-11-22,1.8395,7.418,/rOZt5FVZC51keFRRUSzWGE5y1Rt.jpg
+tmdb_1722975,Kla Kla Klee Klee Nazriya Thirinjunookki,Unknown,Malayalam,ml,2026-07-03,1.827,0.0,/p4p1ZvwPlhUrbuWmFUP6reJEt0I.jpg
+tmdb_1513475,Aasha,Unknown,Malayalam,ml,2026-09-11,1.8175,7.4,/dZyMVwRhI0Y1ANDRM4sAk7P4hYC.jpg
+tmdb_627336,L2: Empuraan,Unknown,Malayalam,ml,2025-03-27,1.7791,6.208,/rlK1u6zJp8AJ93XX8dgiZVsE5w8.jpg
+tmdb_837013,Meen,Unknown,Malayalam,ml,1980-08-23,1.7556,9.0,/nqZHhjuqS1DcV7IzbbngVSgCPdf.jpg
+tmdb_1398014,Prakambanam,Unknown,Malayalam,ml,2026-01-30,1.7536,4.875,/fos5qG9mDHoeKD21saC0qp7wFkw.jpg
+tmdb_1590718,Dhoomakethu,Unknown,Malayalam,ml,2026-09-25,1.7341,6.833,/bxUSscHMoCkPFRrF40Vtncmcpdw.jpg
+tmdb_1506736,Thudakkam,Unknown,Malayalam,ml,2026-08-07,1.7259,5.2,/A8Y0QLNqaFvsergQe80tC6Nfa2k.jpg
+tmdb_1326891,Ananthan Kaadu,Unknown,Malayalam,ml,2026-06-25,1.718,3.5,/a8Ut1fkbqvolWfEIl8Voa1oUsDG.jpg
+tmdb_1244711,Many Many Happy Returns,Unknown,Malayalam,ml,2026-12-04,1.7063,0.0,/pvkFU4eZcJdxnWnUX8uIcPFKmfV.jpg
+tmdb_129439,Bachelor Party,Unknown,Malayalam,ml,2012-07-15,1.7005,5.4,/w62c1W3m8eUxdlhIKAKAQ5iFkp.jpg
+tmdb_1003596,Avengers: Doomsday,Unknown,Hollywood,en,2026-12-15,359.5619,0.0,/jzPwsojjFStf5lR5Nm07w2hH56G.jpg
+tmdb_1368337,The Odyssey,Unknown,Hollywood,en,2026-07-15,250.5652,8.045,/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg
+tmdb_1400940,Clayface,Unknown,Hollywood,en,2026-10-19,233.1029,7.7,/9l1NuFjel2j89hiuiJbsxfblqjy.jpg
+tmdb_969681,Spider-Man: Brand New Day,Unknown,Hollywood,en,2026-07-29,209.0899,8.4,/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg
+tmdb_1300968,The Hunger Games: Sunrise on the Reaping,Unknown,Hollywood,en,2026-11-18,181.2225,7.623,/5ffVOGY3x3Sn3jovzvycJeizpks.jpg
+tmdb_1137888,The Man with the Bag,Unknown,Hollywood,en,2026-12-02,138.9458,6.487,/s5nq2q5tB9N0nUYsZE9LR1BuQw6.jpg
+tmdb_1437511,How to Rob a Bank,Unknown,Hollywood,en,2026-11-10,122.206,6.414,/ifYDZkr2qkHFz87TNVvlxajOxl5.jpg
+tmdb_1170608,Dune: Part Three,Unknown,Hollywood,en,2026-12-15,143.5688,5.4,/f1VpJjOuOhN6pHLL3axX58zFSFB.jpg
+tmdb_771,Home Alone,Unknown,Hollywood,en,1990-11-16,107.6941,7.477,/onTSipZ8R3bliBdKfPtsDuHTdlL.jpg
+tmdb_791523,Wildwood,Unknown,Hollywood,en,2026-10-22,110.4836,8.31,/snFM00mpNAfUzUtkdEW0uDEvXA0.jpg
+tmdb_1153576,Street Fighter,Unknown,Hollywood,en,2026-10-13,93.7896,6.462,/dJPT2Uf12X6aFg8i5N67NTpIZ9t.jpg
+tmdb_1255833,Whalefall,Unknown,Hollywood,en,2026-10-14,87.2434,7.195,/vjTYUTgh9nO88i6HZ4YPRhiFL05.jpg
+tmdb_1741617,Hansel & Gretel's Halloween,Unknown,Hollywood,en,2026-08-01,81.8628,6.5,/taNnBPN5FrJqYxsiJIqAL0KhqZ.jpg
+tmdb_1765072,You Can See Everything,Unknown,Hollywood,en,2026-10-16,87.5855,8.323,/1CfIdJEAm3m1bgZ0jgjmZRxiCi5.jpg
+tmdb_1379537,The Gallerist,Unknown,Hollywood,en,2026-12-04,74.552,6.1,/i6UlG5u8BTsbsSnjFvcoqy68gDH.jpg
+tmdb_693134,Dune: Part Two,Unknown,Hollywood,en,2024-02-27,82.7078,8.145,/6izwz7rsy95ARzTR3poZ8H6c5pp.jpg
+tmdb_755898,War of the Worlds,Unknown,Hollywood,en,2025-07-29,77.2566,4.037,/yvirUYrva23IudARHn3mMGVxWqM.jpg
+tmdb_687163,Project Hail Mary,Unknown,Hollywood,en,2026-03-15,71.7763,8.604,/iOb2fjXLbpJgyQXe46n1WtGCnaa.jpg
+tmdb_438631,Dune,Unknown,Hollywood,en,2021-09-15,71.127,7.788,/v1tRXZ4JtD2Iv6fjkPvT4GiwslV.jpg
+tmdb_1263337,Heart of the Beast,Unknown,Hollywood,en,2026-09-23,62.1702,7.919,/6sYemVUn79UPKz1ZsSG6kPU4RVy.jpg
+tmdb_1423191,Resident Evil,Unknown,Hollywood,en,2026-09-16,67.7908,7.52,/gAgWJhUSQWCgtKR8170nMkYlBda.jpg
+tmdb_1538497,Hexed,Unknown,Hollywood,en,2026-11-25,66.9319,6.408,/yykeYKbDBM9eUMJUucaaDo2mi1p.jpg
+tmdb_1339713,Obsession,Unknown,Hollywood,en,2026-05-13,63.6376,8.143,/bRwnj8WEKBCvmfeUNOukJPwB43K.jpg
+tmdb_872585,Oppenheimer,Unknown,Hollywood,en,2023-07-19,63.1714,8.022,/8Gxv8gSFCU0XGDykEGv7zR1n2ua.jpg
+tmdb_1562642,Ghost Soldier,Unknown,Hollywood,en,2026-11-04,62.4391,8.5,/8Y4oJ5iUs3hgPcDB3SIEmsNYjZk.jpg
+tmdb_858035,Klara and the Sun,Unknown,Hollywood,en,2026-10-21,62.2627,6.0,/xqovj2p6HRsgHxN81qYAYF4StgM.jpg
+tmdb_157336,Interstellar,Unknown,Hollywood,en,2014-11-04,61.9705,8.494,/yQvGrMoipbRoddT0ZR8tPoR7NfX.jpg
+tmdb_1595124,Steps,Unknown,Hollywood,en,2026-11-20,59.5011,7.374,/jtfCcWZ3ZyKdgi0u7JVOxEOSSJP.jpg
+tmdb_27205,Inception,Unknown,Hollywood,en,2010-07-15,58.7796,8.373,/ljsZTbVsrQSqZgWeep2B1QiDKuh.jpg
+tmdb_278,The Shawshank Redemption,Unknown,Hollywood,en,1994-09-23,58.3641,8.736,/9cqNxx0GxF0bflZmeSMuL5tnGzr.jpg
+tmdb_155,The Dark Knight,Unknown,Hollywood,en,2008-07-16,56.7434,8.542,/qJ2tW6WMUDux911r6m7haRef0WH.jpg
+tmdb_238,The Godfather,Unknown,Hollywood,en,1972-03-14,53.7794,8.691,/3bhkrj58Vtu7enYsRolD1fZdja1.jpg
+tmdb_299536,Avengers: Infinity War,Unknown,Hollywood,en,2018-04-25,51.6968,8.246,/7WsyChQLEftFiDOVTGkv3hFpyyt.jpg
+tmdb_24428,The Avengers,Unknown,Hollywood,en,2012-04-25,51.2695,8.087,/RYMX2wcKCBAr24UyPD7xwmjaTn.jpg
+tmdb_26817,Sex and the Single Girl,Unknown,Hollywood,en,1964-12-25,50.3412,6.6,/eGGj9foBY4jonHskGq7ysgf2ESR.jpg
+tmdb_1401586,Sonic the Hedgehog 4,Unknown,Hollywood,en,2027-03-11,49.4338,0.0,/fszzCq8FHAw0Z5aTu9EuRtcpDuP.jpg
+tmdb_671,Harry Potter and the Philosopher's Stone,Unknown,Hollywood,en,2001-11-16,49.0806,7.904,/wuMc08IPKEatf9rnMNXvIDxqP4W.jpg
+tmdb_1078446,Violent Night 2,Unknown,Hollywood,en,2026-12-02,48.5717,6.603,/7HPvgItDw9NgW3iy4tFRRuGNbuN.jpg
+tmdb_299534,Avengers: Endgame,Unknown,Hollywood,en,2019-04-24,48.3057,8.247,/jtDv3lCnST0fZRvdYFwR5CVwK2x.jpg
+tmdb_1400837,Other Mommy,Unknown,Hollywood,en,2026-10-07,48.1561,6.59,/fGRNCssTRrhYZxNzykGGCoMsAVq.jpg
+tmdb_1588626,In a Holidaze,Unknown,Hollywood,en,2026-12-02,36.9344,6.304,/xJDXz51NMvxZMnLuw8Li6Z1Obhz.jpg
+tmdb_1567605,Ebenezer,Unknown,Hollywood,en,2026-11-11,43.0304,7.485,/aIa9MXUMp0kfyVjD9AokUfaOsgA.jpg
+tmdb_603,The Matrix,Unknown,Hollywood,en,1999-03-31,45.0927,8.267,/dXNAPwY7VrqMAo51EKhhCJfaGb5.jpg
+tmdb_120,The Lord of the Rings: The Fellowship of the Ring,Unknown,Hollywood,en,2001-12-18,46.2517,8.5,/6oom5QYQ2yQTMJIbnvbkBL9cHo6.jpg
+tmdb_122,The Lord of the Rings: The Return of the King,Unknown,Hollywood,en,2003-12-17,43.0721,8.51,/rCzpDGLbOoPwLjy3OAm5NUPOTrC.jpg
+tmdb_634649,Spider-Man: No Way Home,Unknown,Hollywood,en,2021-12-15,43.3616,7.943,/1g0dhYtq4irTY1GPXvft6k4YLjm.jpg
+tmdb_1084242,Zootopia 2,Unknown,Hollywood,en,2025-11-26,40.3228,7.654,/oJ7g2CifqpStmoYQyaLQgEU32qO.jpg
+tmdb_1280115,Way of the Warrior Kid,Unknown,Hollywood,en,2026-11-24,38.4226,7.789,/atI81xXKNVah7PJFBo3aXqQKtnG.jpg
+tmdb_772,Home Alone 2: Lost in New York,Unknown,Hollywood,en,1992-11-15,43.1179,6.803,/uuitWHpJwxD1wruFl2nZHIb4UGN.jpg
+tmdb_569094,Spider-Man: Across the Spider-Verse,Unknown,Hollywood,en,2023-05-31,43.4639,8.343,/8Vt6mWEReuy4Of61Lnj5Xj704m8.jpg
+tmdb_550,Fight Club,Unknown,Hollywood,en,1999-10-15,43.554,8.438,/jSziioSwPVrOy9Yow3XhWIBDjq1.jpg
+tmdb_1400336,Focker In-Law,Unknown,Hollywood,en,2026-11-21,41.8245,7.0,/iHJhSfqFpDMOyeMc6h6BOeHxse2.jpg
+tmdb_335984,Blade Runner 2049,Unknown,Hollywood,en,2017-10-04,38.0628,7.617,/gajva2L0rPYkEWjzgFlBXCAVBE5.jpg
+tmdb_1084244,Toy Story 5,Unknown,Hollywood,en,2026-06-17,40.0243,8.219,/sfQtVlIHljToOwYjhe21KPGzZWK.jpg
+tmdb_1384216,The Dog Stars,Unknown,Hollywood,en,2026-08-26,36.9401,7.139,/5O616X9vmRzQdB68PHzBewPittd.jpg
+tmdb_1551025,Guarding Stars,Unknown,Hollywood,en,2026-11-18,37.1769,6.74,/5bsXFYXOlbzHBpl9mPaxmOPIQJ9.jpg
+tmdb_1726,Iron Man,Unknown,Hollywood,en,2008-04-30,39.6195,7.7,/78lPtwv72eTNqFW9COBYI0dWDJa.jpg
+tmdb_617126,The Fantastic 4: First Steps,Unknown,Hollywood,en,2025-07-23,39.5748,6.9,/nf5qaSEvyYSNeFH0YhSs5EsBLX9.jpg
+tmdb_414906,The Batman,Unknown,Hollywood,en,2022-03-01,37.9275,7.675,/74xTEgt7R36Fpooo50r9T25onhq.jpg
+tmdb_131631,The Hunger Games: Mockingjay - Part 1,Unknown,Hollywood,en,2014-11-19,37.4376,6.817,/4FAA18ZIja70d1Tu5hr5cj2q1sB.jpg
+tmdb_1003596,Avengers: Doomsday,Unknown,Marvel,en,2026-12-15,359.5619,8.3,/jzPwsojjFStf5lR5Nm07w2hH56G.jpg
+tmdb_969681,Spider-Man: Brand New Day,Unknown,Marvel,en,2026-07-29,209.0899,8.4,/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg
+tmdb_24428,The Avengers,Unknown,Marvel,en,2012-04-25,52.8417,8.1,/RYMX2wcKCBAr24UyPD7xwmjaTn.jpg
+tmdb_299536,Avengers: Infinity War,Unknown,Marvel,en,2018-04-25,52.14,8.246,/7WsyChQLEftFiDOVTGkv3hFpyyt.jpg
+tmdb_299534,Avengers: Endgame,Unknown,Marvel,en,2019-04-24,46.7146,8.247,/jtDv3lCnST0fZRvdYFwR5CVwK2x.jpg
+tmdb_634649,Spider-Man: No Way Home,Unknown,Marvel,en,2021-12-15,43.3616,7.9,/1g0dhYtq4irTY1GPXvft6k4YLjm.jpg
+tmdb_1726,Iron Man,Unknown,Marvel,en,2008-04-30,39.6195,7.7,/78lPtwv72eTNqFW9COBYI0dWDJa.jpg
+tmdb_617126,The Fantastic 4: First Steps,Unknown,Marvel,en,2025-07-23,39.5748,6.9,/nf5qaSEvyYSNeFH0YhSs5EsBLX9.jpg
+tmdb_533535,Deadpool & Wolverine,Unknown,Marvel,en,2024-07-24,36.7561,7.582,/8cdWjvZQUExUUTzyp4t6EDMubfO.jpg
+tmdb_986056,Thunderbolts*,Unknown,Marvel,en,2025-04-30,35.5839,7.284,/hqcexYHbiTBfDIdDWxrxPtVndBX.jpg
+tmdb_99861,Avengers: Age of Ultron,Unknown,Marvel,en,2015-04-22,33.8207,7.277,/4ssDuvEDkSArWEdyBl2X5EHvYKU.jpg
+tmdb_453395,Doctor Strange in the Multiverse of Madness,Unknown,Marvel,en,2022-05-04,30.7027,7.212,/ddJcSKbcp4rKZTmuyWaMhuwcfMz.jpg
+tmdb_566525,Shang-Chi and the Legend of the Ten Rings,Unknown,Marvel,en,2021-09-01,29.7491,7.471,/9f2Q0U3IOsLgrI2HkvldwSABZy5.jpg
+tmdb_271110,Captain America: Civil War,Unknown,Marvel,en,2016-04-27,29.3473,7.455,/rAGiXaUfPzY7CDEyNKUofk3Kw2e.jpg
+tmdb_315635,Spider-Man: Homecoming,Unknown,Marvel,en,2017-07-05,27.8333,7.3,/c24sv2weTHPsmDa7jEMN0m2P3RT.jpg
+tmdb_429617,Spider-Man: Far From Home,Unknown,Marvel,en,2019-06-28,26.9732,7.4,/4q2NNj4S5dG2RLF9CpXsej7yXl.jpg
+tmdb_505642,Black Panther: Wakanda Forever,Unknown,Marvel,en,2022-11-09,25.2714,6.973,/sv1xJUazXeYqALzczSZ3O6nkH75.jpg
+tmdb_447365,Guardians of the Galaxy Vol. 3,Unknown,Marvel,en,2023-05-03,25.2166,7.929,/r2J02Z2OpNTctfOSN1Ydgii51I3.jpg
+tmdb_284054,Black Panther,Unknown,Marvel,en,2018-02-13,25.9748,7.357,/uxzzxijgPIY7slzFvMotPv8wjKA.jpg
+tmdb_822119,Captain America: Brave New World,Unknown,Marvel,en,2025-02-12,23.3579,5.9,/pzIddUEMWhWzfvLI3TwxUG2wGoi.jpg
+tmdb_10138,Iron Man 2,Unknown,Marvel,en,2010-04-28,24.4232,6.9,/6WBeq4fCfn7AN0o21W9qNcRF2l9.jpg
+tmdb_283995,Guardians of the Galaxy Vol. 2,Unknown,Marvel,en,2017-04-25,23.2911,7.606,/y4MBh0EjBlMuOzv9axM4qJlmhzz.jpg
+tmdb_284053,Thor: Ragnarok,Unknown,Marvel,en,2017-10-24,22.5453,7.577,/rzRwTcFvttcN1ZpX2xv4j3tSdJu.jpg
+tmdb_284052,Doctor Strange,Unknown,Marvel,en,2016-10-25,22.1625,7.425,/uGBVj3bEbCoZbDjjl9wTxcygko1.jpg
+tmdb_68721,Iron Man 3,Unknown,Marvel,en,2013-04-18,22.6903,6.933,/qhPtAc1TKbMPqNvcdXSOn9Bn7hZ.jpg
+tmdb_10195,Thor,Unknown,Marvel,en,2011-04-27,20.6083,6.772,/prSfAi1xGrhLQNxVSUFh61xQ4Qy.jpg
+tmdb_616037,Thor: Love and Thunder,Unknown,Marvel,en,2022-07-06,20.2936,6.341,/pIkRyD18kl4FhoCNQuWxWu5cBLM.jpg
+tmdb_1724,The Incredible Hulk,Unknown,Marvel,en,2008-06-12,20.6134,6.266,/gKzYx79y0AQTL4UAk1cBQJ3nvrm.jpg
+tmdb_102899,Ant-Man,Unknown,Marvel,en,2015-07-14,19.0294,7.1,/rQRnQfUl3kfp78nCWq8Ks04vnq1.jpg
+tmdb_363088,Ant-Man and the Wasp,Unknown,Marvel,en,2018-07-04,18.307,6.889,/cFQEO687n1K6umXbInzocxcnAQz.jpg
+tmdb_524434,Eternals,Unknown,Marvel,en,2021-11-03,18.82,6.731,/lFByFSLV5WDJEv3KabbdAF959F2.jpg
+tmdb_640146,Ant-Man and the Wasp: Quantumania,Unknown,Marvel,en,2023-02-15,17.9191,6.19,/14SLpyaZRyld83ERrxbjvD73D6Q.jpg
+tmdb_559,Spider-Man 3,Unknown,Marvel,en,2007-05-01,18.3682,6.49,/qFmwhVUoUSXjkKRmca5yGDEXBIj.jpg
+tmdb_76338,Thor: The Dark World,Unknown,Marvel,en,2013-10-30,16.808,6.5,/wp6OxE4poJ4G7c0U2ZIXasTSMR7.jpg
+tmdb_299537,Captain Marvel,Unknown,Marvel,en,2019-03-06,17.0233,6.76,/AtsgWhDnHTq68L0lLsUrCnM7TjG.jpg
+tmdb_100402,Captain America: The Winter Soldier,Unknown,Marvel,en,2014-03-20,16.2429,7.651,/tVFRpFw3xTedgPGqxW0AOI8Qhh0.jpg
+tmdb_1439930,The Punisher: One Last Kill,Unknown,Marvel,en,2026-05-12,15.8142,8.213,/qQclTgLMDvGBuUBFGHRipxkEwWR.jpg
+tmdb_609681,The Marvels,Unknown,Marvel,en,2023-11-08,16.1187,5.892,/9GBhzXMFjgcZ3FdR9w3bUMMTps5.jpg
+tmdb_1771,Captain America: The First Avenger,Unknown,Marvel,en,2011-07-22,16.6173,7.013,/vSNxAJTlD0r02V9sPYpOjqDZXUK.jpg
+tmdb_118340,Guardians of the Galaxy,Unknown,Marvel,en,2014-07-30,15.1985,7.907,/r7vmZjiyZw9rpJMQJdXpjgiCOk9.jpg
+tmdb_1003598,Avengers: Secret Wars,Unknown,Marvel,en,2027-12-15,13.807,0.0,/f0YBuh4hyiAheXhh4JnJWoKi9g5.jpg
+tmdb_1250,Ghost Rider,Unknown,Marvel,en,2007-01-15,11.8288,5.625,/4quwR1VwZouD0YF9AaD72kQAjxH.jpg
+tmdb_1979,Fantastic Four: Rise of the Silver Surfer,Unknown,Marvel,en,2007-06-13,10.8251,5.639,/9wRfzTcMyyzkQxVDqBHv8RwuZOv.jpg
+tmdb_774752,The Guardians of the Galaxy Holiday Special,Unknown,Marvel,en,2022-11-18,10.5425,7.068,/8dqXyslZ2hv49Oiob9UjlGSHSTR.jpg
+tmdb_894205,Werewolf by Night,Unknown,Marvel,en,2022-09-25,7.6254,6.961,/mvIvNKRIJPPS7WSFarFhOAGIVnU.jpg
+tmdb_13056,Punisher: War Zone,Unknown,Marvel,en,2008-12-05,5.2369,5.9,/oOvKJgYUIpfswGHAdW6159bPbvM.jpg
+tmdb_76535,Marvel One-Shot: A Funny Thing Happened on the Way to Thor's Hammer,Unknown,Marvel,en,2011-10-25,4.2059,6.873,/njrOqsmFH4pxBrhcoslqLfw2OGk.jpg
+tmdb_253980,Marvel One-Shot: All Hail the King,Unknown,Marvel,en,2014-02-04,3.8635,6.744,/y0QYZPWgeGKOvyrzi6Oz3aJPxJa.jpg
+tmdb_119569,Marvel One-Shot: Item 47,Unknown,Marvel,en,2012-08-29,3.7741,6.421,/hnSxG8clwLuAXEkp9emc8HCUcHD.jpg
+tmdb_1165487,Marvel Studios Assembled: The Making of the Guardians of the Galaxy Vol. 3,Unknown,Marvel,en,2023-09-12,3.6921,6.7,/w9rY9CT7pI3pl6ATcAS7bXrIDc5.jpg
+tmdb_211387,Marvel One-Shot: Agent Carter,Unknown,Marvel,en,2013-10-04,3.6061,7.243,/4vFKKWPvCVDJTOWiwReBfpAMScP.jpg
+tmdb_1015595,Marvel Studios Assembled: The Making of Thor: Love and Thunder,Unknown,Marvel,en,2022-09-08,3.5409,6.955,/eb7GP3cttApzilOOM52L129Eaaj.jpg
+tmdb_936643,Marvel Studios Assembled: The Making of Hawkeye,Unknown,Marvel,en,2022-02-09,3.437,7.127,/pQOLNPHe4rwXl3RpKNa0VWjYNLR.jpg
+tmdb_14613,Next Avengers: Heroes of Tomorrow,Unknown,Marvel,en,2008-09-02,3.3762,7.059,/1y4J9HZJoTIMdt77wCq80uXaQJ.jpg
+tmdb_1293690,Untitled X-Men Film,Unknown,Marvel,en,2028-05-04,3.3656,0.0,/jSn3jOzI91dOx4aVdfMrirWXH6R.jpg
+tmdb_1359227,LEGO Marvel Avengers: Mission Demolition,Unknown,Marvel,en,2024-10-17,3.3438,6.5,/s3qM33JHOntz2D7o6FGRf5yuI1v.jpg
+tmdb_1154598,LEGO Marvel Avengers: Code Red,Unknown,Marvel,en,2023-10-26,3.294,6.5,/rDzig50dj7VpLwJ7SThbamETK1G.jpg
+tmdb_259910,Marvel Studios: Assembling a Universe,Unknown,Marvel,en,2014-03-18,3.2917,6.903,/41Ke02UzYoPsiTc3YbomPGiQKMl.jpg
+tmdb_1010821,Groot Takes a Bath,Unknown,Marvel,en,2022-08-10,3.2502,7.095,/egBOw7NBMuM283SOltESKq0gJjJ.jpg
